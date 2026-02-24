@@ -1,0 +1,103 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+}
+
+.logo h1 {
+    font-size:24px;
+}
+
+.nav-links {
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a {
+    text-decoration:none;
+    color:gray;
+    font-weight:500;
+}
+
+.nav-links a:hover {
+    color:#2196f3;
+}
+
+/* USER BUTTON */
+.login {
+    padding:10px 18px;
+    border-radius:8px;
+    background-color:#dbeafe;
+    color:#2563eb;
+    font-weight:500;
+    cursor:pointer;
+    transition:0.3s ease;
+}
+
+.login:hover {
+    background-color:#93c5fd;
+}
+
+.hero {
+    height: calc(100vh - 80px);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 100px;
+    background-color:rgb(250,252,252);
+}
+
+.left-box {
+    width:50%;
+}
+
+.left-box h1 {
+    font-size:3.5rem;  
+}
+
+#three {
+    color:#2196f3;
+}
+
+.left-box p {
+    margin-top:15px;
+    max-width:500px;
+    line-height:1.6;
+    color:gray;
+}
+
+
+button {
+    margin-top:20px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    background-color:#75bceb;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+button:active{
+    background-color: #2563eb;
+    transform: scale(0.95);
+}
+
+.right-box {
+    width:45%;
+}
+
+.right-box img {
+    width:600px;
+    height:600px;
+}
